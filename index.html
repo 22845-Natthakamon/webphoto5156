@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แบบฟอร์มบันทึกงาน</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#FFF8DC;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:420px;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align:center;
+    color:#d4a017;
+}
+
+label{
+    font-weight:bold;
+    display:block;
+    margin-top:12px;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:2px solid #FFD54F;
+    border-radius:8px;
+    box-sizing:border-box;
+}
+
+textarea{
+    resize:none;
+    height:100px;
+}
+
+button{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    background:#FBC02D;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#F9A825;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>📝 แบบฟอร์มบันทึกงาน</h2>
+
+    <form>
+        <label>ชื่องาน</label>
+        <input type="text" placeholder="กรอกชื่องาน">
+
+        <label>วันที่</label>
+        <input type="date">
+
+        <label>รายละเอียดงาน</label>
+        <textarea placeholder="บันทึกรายละเอียดงาน..."></textarea>
+
+        <button type="submit">บันทึกงาน</button>
+    </form>
+</div>
+
+</body>
+</html>
